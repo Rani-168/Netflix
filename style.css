@@ -1,43 +1,124 @@
-body{
-    margin: 0;
-    padding: 0;
-   
-    
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-.hero{
-    width: 100%;
-    height: 100vh;
-    background-image: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1192,h_670,q_70,strp/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii9mL2Y1NjJhYWY0LTVkYmItNDYwMy1hMzJiLTZlZjZjMjIzMDEzNi9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.FScrpAAFnKqBVKwe2syeiOww6mfH6avq-DRHZ_uFVNw' );
+.container{
+    background-image: 
+    linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.7)),
+    url("https://cdn.mos.cms.futurecdn.net/rDJegQJaCyGaYysj2g5XWY.jpg");
     background-size: cover;
-    background-position: center;
-    
-
+    height: 100vh;
+    display: flex;
+     
 }
-
-
 
 .logo{
     width: 150px;
-    height: auto;
-    margin: 20px;
+    margin: 25px 150px;
+    
+}
+    
+
+
+.language-select{
+    position: absolute;
+    top: 30px;
+    right: 280px;
+    background-color: transparent;
+    color: rgb(254, 252, 252);
+    border: 1px solid rgb(244, 243, 243);
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 6px 20px;
+
+    
+}
+
+.sign-in{
+    position: absolute;
+    top: 30px;
+    right: 180px;
+    background-color: #e50914;
+    color: rgb(255, 255, 255);
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    text-decoration: none;
+
+    
 }
 
 .content{
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    text-align: center;
-    color: white;
+    margin-top: 60px;
+    height: calc(100vh - 90px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  color: #fcfbfb;
+
+    
 }
+
 .content h1{
-    font-size: 48px;
-    margin-bottom: 20px;
+  font-size: 75px;
+  margin-bottom: 20px;
+  
+
+}
+
+.content h3{
+  font-size: 25px;
+  margin-bottom: 20px;
+  
+
 }
 
 .content p{
-    font-size: 24px;
-    margin-bottom: 30px;
+  font-size: 20px;
+  margin-bottom: 20px;
+  
+
 }
+
+.form{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+}
+
+.form input{
+  padding: 20px 120px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  margin-right: 10px;
+
+  border: 1px solid rgb(244, 243, 243);
+  background-color: transparent;
+}
+
+.form button{
+  padding: 20px 70px;
+  font-size: 16px;
+  background-color: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  
+}
+
+
+
+
+
+
 
